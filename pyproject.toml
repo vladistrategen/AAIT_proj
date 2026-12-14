@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssl-imagenet"
+version = "0.1.0"
+description = "Splits, data pipeline and shared eval script for semi-supervised ImageNet with pseudo-labels"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "torchvision>=0.19", "numpy", "pillow"]
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib"]
+plots = ["matplotlib"]  # only for python -m ssl_imagenet.plot_results
+groups = ["nltk"]  # only to rebuild ssl_imagenet/data/imagenet_groups.csv
+
+[tool.setuptools]
+packages = ["ssl_imagenet"]
+
+[tool.setuptools.package-data]
+ssl_imagenet = ["data/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

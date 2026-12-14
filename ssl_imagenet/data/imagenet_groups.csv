@@ -1,0 +1,1001 @@
+wnid,group
+n01440764,fish
+n01443537,fish
+n01484850,fish
+n01491361,fish
+n01494475,fish
+n01496331,fish
+n01498041,fish
+n01514668,bird
+n01514859,bird
+n01518878,bird
+n01530575,bird
+n01531178,bird
+n01532829,bird
+n01534433,bird
+n01537544,bird
+n01558993,bird
+n01560419,bird
+n01580077,bird
+n01582220,bird
+n01592084,bird
+n01601694,bird
+n01608432,bird
+n01614925,bird
+n01616318,bird
+n01622779,bird
+n01629819,amphibian
+n01630670,amphibian
+n01631663,amphibian
+n01632458,amphibian
+n01632777,amphibian
+n01641577,amphibian
+n01644373,amphibian
+n01644900,amphibian
+n01664065,reptile
+n01665541,reptile
+n01667114,reptile
+n01667778,reptile
+n01669191,reptile
+n01675722,reptile
+n01677366,reptile
+n01682714,reptile
+n01685808,reptile
+n01687978,reptile
+n01688243,reptile
+n01689811,reptile
+n01692333,reptile
+n01693334,reptile
+n01694178,reptile
+n01695060,reptile
+n01697457,reptile
+n01698640,reptile
+n01704323,reptile
+n01728572,reptile
+n01728920,reptile
+n01729322,reptile
+n01729977,reptile
+n01734418,reptile
+n01735189,reptile
+n01737021,reptile
+n01739381,reptile
+n01740131,reptile
+n01742172,reptile
+n01744401,reptile
+n01748264,reptile
+n01749939,reptile
+n01751748,reptile
+n01753488,reptile
+n01755581,reptile
+n01756291,reptile
+n01768244,other animal
+n01770081,arachnid
+n01770393,arachnid
+n01773157,arachnid
+n01773549,arachnid
+n01773797,arachnid
+n01774384,arachnid
+n01774750,arachnid
+n01775062,arachnid
+n01776313,arachnid
+n01784675,other animal
+n01795545,bird
+n01796340,bird
+n01797886,bird
+n01798484,bird
+n01806143,bird
+n01806567,bird
+n01807496,bird
+n01817953,bird
+n01818515,bird
+n01819313,bird
+n01820546,bird
+n01824575,bird
+n01828970,bird
+n01829413,bird
+n01833805,bird
+n01843065,bird
+n01843383,bird
+n01847000,bird
+n01855032,bird
+n01855672,bird
+n01860187,bird
+n01871265,other mammal
+n01872401,other mammal
+n01873310,other mammal
+n01877812,other mammal
+n01882714,other mammal
+n01883070,other mammal
+n01910747,other animal
+n01914609,other animal
+n01917289,other animal
+n01924916,other animal
+n01930112,other animal
+n01943899,other animal
+n01944390,other animal
+n01945685,other animal
+n01950731,other animal
+n01955084,other animal
+n01968897,other animal
+n01978287,crustacean
+n01978455,crustacean
+n01980166,crustacean
+n01981276,crustacean
+n01983481,crustacean
+n01984695,crustacean
+n01985128,crustacean
+n01986214,crustacean
+n01990800,crustacean
+n02002556,bird
+n02002724,bird
+n02006656,bird
+n02007558,bird
+n02009229,bird
+n02009912,bird
+n02011460,bird
+n02012849,bird
+n02013706,bird
+n02017213,bird
+n02018207,bird
+n02018795,bird
+n02025239,bird
+n02027492,bird
+n02028035,bird
+n02033041,bird
+n02037110,bird
+n02051845,bird
+n02056570,bird
+n02058221,bird
+n02066245,other mammal
+n02071294,other mammal
+n02074367,other mammal
+n02077923,other mammal
+n02085620,dog
+n02085782,dog
+n02085936,dog
+n02086079,dog
+n02086240,dog
+n02086646,dog
+n02086910,dog
+n02087046,dog
+n02087394,dog
+n02088094,dog
+n02088238,dog
+n02088364,dog
+n02088466,dog
+n02088632,dog
+n02089078,dog
+n02089867,dog
+n02089973,dog
+n02090379,dog
+n02090622,dog
+n02090721,dog
+n02091032,dog
+n02091134,dog
+n02091244,dog
+n02091467,dog
+n02091635,dog
+n02091831,dog
+n02092002,dog
+n02092339,dog
+n02093256,dog
+n02093428,dog
+n02093647,dog
+n02093754,dog
+n02093859,dog
+n02093991,dog
+n02094114,dog
+n02094258,dog
+n02094433,dog
+n02095314,dog
+n02095570,dog
+n02095889,dog
+n02096051,dog
+n02096177,dog
+n02096294,dog
+n02096437,dog
+n02096585,dog
+n02097047,dog
+n02097130,dog
+n02097209,dog
+n02097298,dog
+n02097474,dog
+n02097658,dog
+n02098105,dog
+n02098286,dog
+n02098413,dog
+n02099267,dog
+n02099429,dog
+n02099601,dog
+n02099712,dog
+n02099849,dog
+n02100236,dog
+n02100583,dog
+n02100735,dog
+n02100877,dog
+n02101006,dog
+n02101388,dog
+n02101556,dog
+n02102040,dog
+n02102177,dog
+n02102318,dog
+n02102480,dog
+n02102973,dog
+n02104029,dog
+n02104365,dog
+n02105056,dog
+n02105162,dog
+n02105251,dog
+n02105412,dog
+n02105505,dog
+n02105641,dog
+n02105855,dog
+n02106030,dog
+n02106166,dog
+n02106382,dog
+n02106550,dog
+n02106662,dog
+n02107142,dog
+n02107312,dog
+n02107574,dog
+n02107683,dog
+n02107908,dog
+n02108000,dog
+n02108089,dog
+n02108422,dog
+n02108551,dog
+n02108915,dog
+n02109047,dog
+n02109525,dog
+n02109961,dog
+n02110063,dog
+n02110185,dog
+n02110341,dog
+n02110627,dog
+n02110806,dog
+n02110958,dog
+n02111129,dog
+n02111277,dog
+n02111500,dog
+n02111889,dog
+n02112018,dog
+n02112137,dog
+n02112350,dog
+n02112706,dog
+n02113023,dog
+n02113186,dog
+n02113624,dog
+n02113712,dog
+n02113799,dog
+n02113978,dog
+n02114367,wild canine
+n02114548,wild canine
+n02114712,wild canine
+n02114855,wild canine
+n02115641,wild canine
+n02115913,wild canine
+n02116738,wild canine
+n02117135,wild canine
+n02119022,wild canine
+n02119789,wild canine
+n02120079,wild canine
+n02120505,wild canine
+n02123045,cat
+n02123159,cat
+n02123394,cat
+n02123597,cat
+n02124075,cat
+n02125311,cat
+n02127052,cat
+n02128385,cat
+n02128757,cat
+n02128925,cat
+n02129165,cat
+n02129604,cat
+n02130308,cat
+n02132136,other mammal
+n02133161,other mammal
+n02134084,other mammal
+n02134418,other mammal
+n02137549,other mammal
+n02138441,other mammal
+n02165105,insect
+n02165456,insect
+n02167151,insect
+n02168699,insect
+n02169497,insect
+n02172182,insect
+n02174001,insect
+n02177972,insect
+n02190166,insect
+n02206856,insect
+n02219486,insect
+n02226429,insect
+n02229544,insect
+n02231487,insect
+n02233338,insect
+n02236044,insect
+n02256656,insect
+n02259212,insect
+n02264363,insect
+n02268443,insect
+n02268853,insect
+n02276258,insect
+n02277742,insect
+n02279972,insect
+n02280649,insect
+n02281406,insect
+n02281787,insect
+n02317335,other animal
+n02319095,other animal
+n02321529,other animal
+n02325366,other mammal
+n02326432,other mammal
+n02328150,other mammal
+n02342885,other mammal
+n02346627,other mammal
+n02356798,other mammal
+n02361337,other mammal
+n02363005,other mammal
+n02364673,other mammal
+n02389026,other mammal
+n02391049,other mammal
+n02395406,other mammal
+n02396427,other mammal
+n02397096,other mammal
+n02398521,other mammal
+n02403003,other mammal
+n02408429,other mammal
+n02410509,other mammal
+n02412080,other mammal
+n02415577,other mammal
+n02417914,other mammal
+n02422106,other mammal
+n02422699,other mammal
+n02423022,other mammal
+n02437312,other mammal
+n02437616,other mammal
+n02441942,other mammal
+n02442845,other mammal
+n02443114,other mammal
+n02443484,other mammal
+n02444819,other mammal
+n02445715,other mammal
+n02447366,other mammal
+n02454379,other mammal
+n02457408,other mammal
+n02480495,primate
+n02480855,primate
+n02481823,primate
+n02483362,primate
+n02483708,primate
+n02484975,primate
+n02486261,primate
+n02486410,primate
+n02487347,primate
+n02488291,primate
+n02488702,primate
+n02489166,primate
+n02490219,primate
+n02492035,primate
+n02492660,primate
+n02493509,primate
+n02493793,primate
+n02494079,primate
+n02497673,primate
+n02500267,primate
+n02504013,other mammal
+n02504458,other mammal
+n02509815,other mammal
+n02510455,other mammal
+n02514041,fish
+n02526121,fish
+n02536864,fish
+n02606052,fish
+n02607072,fish
+n02640242,fish
+n02641379,fish
+n02643566,fish
+n02655020,fish
+n02666196,tool and device
+n02667093,clothing and footwear
+n02669723,clothing and footwear
+n02672831,musical instrument
+n02676566,musical instrument
+n02687172,vehicle
+n02690373,vehicle
+n02692877,vehicle
+n02699494,building and structure
+n02701002,vehicle
+n02704792,vehicle
+n02708093,measuring instrument
+n02727426,building and structure
+n02730930,clothing and footwear
+n02747177,container
+n02749479,weapon
+n02769748,container
+n02776631,building and structure
+n02777292,sports and game equipment
+n02782093,vehicle
+n02783161,tool and device
+n02786058,other artifact
+n02787622,musical instrument
+n02788148,building and structure
+n02790996,sports and game equipment
+n02791124,furniture
+n02791270,building and structure
+n02793495,building and structure
+n02794156,measuring instrument
+n02795169,container
+n02797295,vehicle
+n02799071,sports and game equipment
+n02802426,sports and game equipment
+n02804414,furniture
+n02804610,musical instrument
+n02807133,clothing and footwear
+n02808304,other artifact
+n02808440,container
+n02814533,vehicle
+n02814860,building and structure
+n02815834,container
+n02817516,clothing and footwear
+n02823428,container
+n02823750,container
+n02825657,other artifact
+n02834397,other artifact
+n02835271,vehicle
+n02837789,clothing and footwear
+n02840245,other artifact
+n02841315,tool and device
+n02843684,other artifact
+n02859443,building and structure
+n02860847,vehicle
+n02865351,clothing and footwear
+n02869837,clothing and footwear
+n02870880,furniture
+n02871525,building and structure
+n02877765,other artifact
+n02879718,weapon
+n02883205,clothing and footwear
+n02892201,building and structure
+n02892767,clothing and footwear
+n02894605,building and structure
+n02895154,other artifact
+n02906734,tool and device
+n02909870,container
+n02910353,tool and device
+n02916936,clothing and footwear
+n02917067,vehicle
+n02927161,building and structure
+n02930766,vehicle
+n02939185,household appliance
+n02948072,tool and device
+n02950826,weapon
+n02951358,vehicle
+n02951585,tool and device
+n02963159,clothing and footwear
+n02965783,tool and device
+n02966193,tool and device
+n02966687,tool and device
+n02971356,container
+n02974003,tool and device
+n02977058,tool and device
+n02978881,container
+n02979186,electronic equipment
+n02980441,building and structure
+n02981792,vehicle
+n02988304,electronic equipment
+n02992211,musical instrument
+n02992529,electronic equipment
+n02999410,other artifact
+n03000134,building and structure
+n03000247,other artifact
+n03000684,tool and device
+n03014705,container
+n03016953,furniture
+n03017168,musical instrument
+n03018349,furniture
+n03026506,clothing and footwear
+n03028079,building and structure
+n03032252,building and structure
+n03041632,tool and device
+n03042490,building and structure
+n03045698,other artifact
+n03047690,clothing and footwear
+n03062245,container
+n03063599,container
+n03063689,household appliance
+n03065424,building and structure
+n03075370,tool and device
+n03085013,electronic equipment
+n03089624,building and structure
+n03095699,vehicle
+n03100240,vehicle
+n03109150,tool and device
+n03110669,musical instrument
+n03124043,clothing and footwear
+n03124170,clothing and footwear
+n03125729,furniture
+n03126707,tool and device
+n03127747,clothing and footwear
+n03127925,container
+n03131574,furniture
+n03133878,household appliance
+n03134739,sports and game equipment
+n03141823,tool and device
+n03146219,other artifact
+n03160309,building and structure
+n03179701,furniture
+n03180011,electronic equipment
+n03187595,electronic equipment
+n03188531,clothing and footwear
+n03196217,measuring instrument
+n03197337,measuring instrument
+n03201208,furniture
+n03207743,other artifact
+n03207941,household appliance
+n03208938,tool and device
+n03216828,building and structure
+n03218198,vehicle
+n03220513,other artifact
+n03223299,other artifact
+n03240683,tool and device
+n03249569,musical instrument
+n03250847,tool and device
+n03255030,sports and game equipment
+n03259280,household appliance
+n03271574,tool and device
+n03272010,musical instrument
+n03272562,vehicle
+n03290653,furniture
+n03291819,container
+n03297495,household appliance
+n03314780,other artifact
+n03325584,clothing and footwear
+n03337140,furniture
+n03344393,vehicle
+n03345487,vehicle
+n03347037,other artifact
+n03355925,tool and device
+n03372029,musical instrument
+n03376595,furniture
+n03379051,clothing and footwear
+n03384352,vehicle
+n03388043,building and structure
+n03388183,tool and device
+n03388549,furniture
+n03393912,vehicle
+n03394916,musical instrument
+n03400231,household appliance
+n03404251,clothing and footwear
+n03417042,vehicle
+n03424325,other artifact
+n03425413,tool and device
+n03443371,container
+n03444034,vehicle
+n03445777,sports and game equipment
+n03445924,vehicle
+n03447447,vehicle
+n03447721,musical instrument
+n03450230,clothing and footwear
+n03452741,musical instrument
+n03457902,building and structure
+n03459775,building and structure
+n03461385,building and structure
+n03467068,tool and device
+n03476684,tool and device
+n03476991,other artifact
+n03478589,vehicle
+n03481172,tool and device
+n03482405,container
+n03483316,household appliance
+n03485407,electronic equipment
+n03485794,other artifact
+n03492542,tool and device
+n03494278,musical instrument
+n03495258,musical instrument
+n03496892,tool and device
+n03498962,tool and device
+n03527444,other artifact
+n03529860,building and structure
+n03530642,building and structure
+n03532672,tool and device
+n03534580,clothing and footwear
+n03535780,sports and game equipment
+n03538406,vehicle
+n03544143,measuring instrument
+n03584254,electronic equipment
+n03584829,household appliance
+n03590841,tool and device
+n03594734,clothing and footwear
+n03594945,vehicle
+n03595614,clothing and footwear
+n03598930,sports and game equipment
+n03599486,vehicle
+n03602883,electronic equipment
+n03617480,clothing and footwear
+n03623198,clothing and footwear
+n03627232,tool and device
+n03630383,clothing and footwear
+n03633091,container
+n03637318,other artifact
+n03642806,electronic equipment
+n03649909,tool and device
+n03657121,other artifact
+n03658185,tool and device
+n03661043,building and structure
+n03662601,vehicle
+n03666591,tool and device
+n03670208,vehicle
+n03673027,vehicle
+n03676483,other artifact
+n03680355,clothing and footwear
+n03690938,other artifact
+n03691459,tool and device
+n03692522,tool and device
+n03697007,building and structure
+n03706229,tool and device
+n03709823,container
+n03710193,container
+n03710637,clothing and footwear
+n03710721,clothing and footwear
+n03717622,other artifact
+n03720891,musical instrument
+n03721384,musical instrument
+n03724870,clothing and footwear
+n03729826,tool and device
+n03733131,tool and device
+n03733281,other artifact
+n03733805,container
+n03742115,furniture
+n03743016,building and structure
+n03759954,tool and device
+n03761084,household appliance
+n03763968,clothing and footwear
+n03764736,container
+n03769881,vehicle
+n03770439,clothing and footwear
+n03770679,vehicle
+n03773504,vehicle
+n03775071,clothing and footwear
+n03775546,container
+n03776460,vehicle
+n03777568,vehicle
+n03777754,electronic equipment
+n03781244,building and structure
+n03782006,electronic equipment
+n03785016,vehicle
+n03786901,container
+n03787032,clothing and footwear
+n03788195,building and structure
+n03788365,other artifact
+n03791053,vehicle
+n03792782,vehicle
+n03792972,building and structure
+n03793489,electronic equipment
+n03794056,tool and device
+n03796401,vehicle
+n03803284,tool and device
+n03804744,tool and device
+n03814639,tool and device
+n03814906,other artifact
+n03825788,other artifact
+n03832673,electronic equipment
+n03837869,building and structure
+n03838899,musical instrument
+n03840681,musical instrument
+n03841143,measuring instrument
+n03843555,tool and device
+n03854065,musical instrument
+n03857828,electronic equipment
+n03866082,clothing and footwear
+n03868242,vehicle
+n03868863,tool and device
+n03871628,container
+n03873416,tool and device
+n03874293,tool and device
+n03874599,tool and device
+n03876231,tool and device
+n03877472,clothing and footwear
+n03877845,building and structure
+n03884397,musical instrument
+n03887697,other artifact
+n03888257,tool and device
+n03888605,sports and game equipment
+n03891251,furniture
+n03891332,measuring instrument
+n03895866,vehicle
+n03899768,building and structure
+n03902125,electronic equipment
+n03903868,building and structure
+n03908618,container
+n03908714,tool and device
+n03916031,other artifact
+n03920288,container
+n03924679,tool and device
+n03929660,tool and device
+n03929855,other artifact
+n03930313,building and structure
+n03930630,vehicle
+n03933933,tool and device
+n03935335,container
+n03937543,container
+n03938244,other artifact
+n03942813,sports and game equipment
+n03944341,tool and device
+n03947888,vehicle
+n03950228,container
+n03954731,tool and device
+n03956157,building and structure
+n03958227,container
+n03961711,building and structure
+n03967562,tool and device
+n03970156,tool and device
+n03976467,tool and device
+n03976657,tool and device
+n03977966,vehicle
+n03980874,clothing and footwear
+n03982430,furniture
+n03983396,container
+n03991062,container
+n03992509,tool and device
+n03995372,tool and device
+n03998194,other artifact
+n04004767,electronic equipment
+n04005630,building and structure
+n04008634,weapon
+n04009552,tool and device
+n04019541,tool and device
+n04023962,sports and game equipment
+n04026417,container
+n04033901,tool and device
+n04033995,other artifact
+n04037443,vehicle
+n04039381,tool and device
+n04040759,tool and device
+n04041544,other artifact
+n04044716,tool and device
+n04049303,container
+n04065272,vehicle
+n04067472,tool and device
+n04069434,tool and device
+n04070727,household appliance
+n04074963,tool and device
+n04081281,building and structure
+n04086273,weapon
+n04090263,weapon
+n04099969,furniture
+n04111531,household appliance
+n04116512,tool and device
+n04118538,sports and game equipment
+n04118776,measuring instrument
+n04120489,clothing and footwear
+n04125021,container
+n04127249,tool and device
+n04131690,container
+n04133789,clothing and footwear
+n04136333,clothing and footwear
+n04141076,musical instrument
+n04141327,other artifact
+n04141975,measuring instrument
+n04146614,vehicle
+n04147183,vehicle
+n04149813,building and structure
+n04152593,electronic equipment
+n04153751,tool and device
+n04154565,tool and device
+n04162706,clothing and footwear
+n04179913,household appliance
+n04192698,other artifact
+n04200800,building and structure
+n04201297,other artifact
+n04204238,container
+n04204347,vehicle
+n04208210,tool and device
+n04209133,clothing and footwear
+n04209239,other artifact
+n04228054,tool and device
+n04229816,other artifact
+n04235860,container
+n04238763,electronic equipment
+n04239074,building and structure
+n04243546,tool and device
+n04251144,tool and device
+n04252077,vehicle
+n04252225,vehicle
+n04254120,container
+n04254680,sports and game equipment
+n04254777,clothing and footwear
+n04258138,tool and device
+n04259630,clothing and footwear
+n04263257,container
+n04264628,tool and device
+n04265275,tool and device
+n04266014,vehicle
+n04270147,household appliance
+n04273569,vehicle
+n04275548,tool and device
+n04277352,tool and device
+n04285008,vehicle
+n04286575,tool and device
+n04296562,other artifact
+n04310018,vehicle
+n04311004,building and structure
+n04311174,musical instrument
+n04317175,tool and device
+n04325704,clothing and footwear
+n04326547,building and structure
+n04328186,measuring instrument
+n04330267,tool and device
+n04332243,tool and device
+n04335435,vehicle
+n04336792,vehicle
+n04344873,furniture
+n04346328,building and structure
+n04347754,vehicle
+n04350905,clothing and footwear
+n04355338,measuring instrument
+n04355933,tool and device
+n04356056,tool and device
+n04357314,other artifact
+n04366367,building and structure
+n04367480,tool and device
+n04370456,clothing and footwear
+n04371430,clothing and footwear
+n04371774,tool and device
+n04372370,tool and device
+n04376876,tool and device
+n04380533,furniture
+n04389033,vehicle
+n04392985,electronic equipment
+n04398044,household appliance
+n04399382,other artifact
+n04404412,other artifact
+n04409515,sports and game equipment
+n04417672,other artifact
+n04418357,other artifact
+n04423845,container
+n04428191,tool and device
+n04429376,furniture
+n04435653,other artifact
+n04442312,household appliance
+n04443257,building and structure
+n04447861,furniture
+n04456115,tool and device
+n04458633,building and structure
+n04461696,vehicle
+n04462240,building and structure
+n04465501,vehicle
+n04467665,vehicle
+n04476259,container
+n04479046,clothing and footwear
+n04482393,vehicle
+n04483307,vehicle
+n04485082,tool and device
+n04486054,building and structure
+n04487081,vehicle
+n04487394,musical instrument
+n04493381,container
+n04501370,building and structure
+n04505470,tool and device
+n04507155,other artifact
+n04509417,vehicle
+n04515003,musical instrument
+n04517823,household appliance
+n04522168,container
+n04523525,other artifact
+n04525038,other artifact
+n04525305,tool and device
+n04532106,clothing and footwear
+n04532670,building and structure
+n04536866,musical instrument
+n04540053,sports and game equipment
+n04542943,household appliance
+n04548280,measuring instrument
+n04548362,container
+n04550184,furniture
+n04552348,vehicle
+n04553703,container
+n04554684,household appliance
+n04557648,container
+n04560804,container
+n04562935,container
+n04579145,container
+n04579432,tool and device
+n04584207,clothing and footwear
+n04589890,other artifact
+n04590129,other artifact
+n04591157,clothing and footwear
+n04591713,container
+n04592741,tool and device
+n04596742,household appliance
+n04597913,container
+n04599235,other artifact
+n04604644,building and structure
+n04606251,vehicle
+n04612504,vehicle
+n04613696,building and structure
+n06359193,electronic equipment
+n06596364,other artifact
+n06785654,sports and game equipment
+n06794110,other
+n06874185,other
+n07248320,other artifact
+n07565083,food and drink
+n07579787,food and drink
+n07583066,food and drink
+n07584110,food and drink
+n07590611,food and drink
+n07613480,food and drink
+n07614500,food and drink
+n07615774,food and drink
+n07684084,food and drink
+n07693725,food and drink
+n07695742,food and drink
+n07697313,food and drink
+n07697537,food and drink
+n07711569,fruit and vegetable
+n07714571,fruit and vegetable
+n07714990,fruit and vegetable
+n07715103,fruit and vegetable
+n07716358,fruit and vegetable
+n07716906,fruit and vegetable
+n07717410,fruit and vegetable
+n07717556,fruit and vegetable
+n07718472,fruit and vegetable
+n07718747,fruit and vegetable
+n07720875,fruit and vegetable
+n07730033,fruit and vegetable
+n07734744,fruit and vegetable
+n07742313,fruit and vegetable
+n07745940,fruit and vegetable
+n07747607,fruit and vegetable
+n07749582,fruit and vegetable
+n07753113,fruit and vegetable
+n07753275,fruit and vegetable
+n07753592,fruit and vegetable
+n07754684,fruit and vegetable
+n07760859,fruit and vegetable
+n07768694,fruit and vegetable
+n07802026,food and drink
+n07831146,food and drink
+n07836838,food and drink
+n07860988,food and drink
+n07871810,food and drink
+n07873807,food and drink
+n07875152,food and drink
+n07880968,food and drink
+n07892512,food and drink
+n07920052,food and drink
+n07930864,food and drink
+n07932039,food and drink
+n09193705,natural scene
+n09229709,other
+n09246464,natural scene
+n09256479,natural scene
+n09288635,natural scene
+n09332890,natural scene
+n09399592,natural scene
+n09421951,natural scene
+n09428293,natural scene
+n09468604,natural scene
+n09472597,natural scene
+n09835506,person
+n10148035,person
+n10565667,person
+n11879895,fruit and vegetable
+n11939491,plant and fungus
+n12057211,plant and fungus
+n12144580,fruit and vegetable
+n12267677,fruit and vegetable
+n12620546,fruit and vegetable
+n12768682,fruit and vegetable
+n12985857,plant and fungus
+n12998815,plant and fungus
+n13037406,plant and fungus
+n13040303,plant and fungus
+n13044778,plant and fungus
+n13052670,plant and fungus
+n13054560,plant and fungus
+n13133613,fruit and vegetable
+n15075141,other

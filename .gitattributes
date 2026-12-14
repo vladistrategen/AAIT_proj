@@ -1,0 +1,9 @@
+# Keep LF line endings on every platform. The split lists are checksummed in
+# manifest.json, so a checkout that rewrites their line endings (Git's default
+# on Windows) would make `split_report --verify` fail.
+* text=auto eol=lf
+
+*.docx binary
+*.png binary
+*.pdf binary
+*.pt binary

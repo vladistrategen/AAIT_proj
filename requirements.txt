@@ -1,0 +1,8 @@
+# Install PyTorch first, with the CUDA build that matches your GPU driver:
+#   https://pytorch.org/get-started/locally/
+torch>=2.4
+torchvision>=0.19
+numpy
+pillow
+matplotlib  # only for python -m ssl_imagenet.plot_results
+pytest

@@ -1,0 +1,53 @@
+{
+  "image_size": 64,
+  "batch_size": 16,
+  "mu": 3,
+  "eval_batch_size": 32,
+  "draft": false,
+  "label_pct": 5.0,
+  "seed": 0,
+  "results": [
+    {
+      "workers": 0,
+      "labelled": {
+        "batches": 10,
+        "images": 160,
+        "seconds": 0.12838880000344943,
+        "images_per_second": 1246.2146230489052
+      },
+      "unlabelled": {
+        "batches": 10,
+        "images": 480,
+        "seconds": 1.4785054999956628,
+        "images_per_second": 324.65215719617413
+      },
+      "dev": {
+        "batches": 2,
+        "images": 36,
+        "seconds": 0.09611649999715155,
+        "images_per_second": 374.5454734729924
+      }
+    },
+    {
+      "workers": 4,
+      "labelled": {
+        "batches": 10,
+        "images": 160,
+        "seconds": 0.1274492000011378,
+        "images_per_second": 1255.4021523757826
+      },
+      "unlabelled": {
+        "batches": 10,
+        "images": 480,
+        "seconds": 0.21345739999378566,
+        "images_per_second": 2248.6922449817816
+      },
+      "dev": {
+        "batches": 2,
+        "images": 36,
+        "seconds": 0.672365999998874,
+        "images_per_second": 53.54226715815536
+      }
+    }
+  ]
+}

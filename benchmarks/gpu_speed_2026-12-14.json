@@ -1,0 +1,33 @@
+{
+  "note": "Recorded from the run of 2026-12-14 with no other program using the GPU (0% load before the run). Model only: ResNet-50 on synthetic batches, 30 timed steps after 20 warm-up steps. Reproduce with: python tools/gpu_speed.py --out benchmarks/gpu_speed.json",
+  "date": "2026-12-14",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "gpu_memory_total_mib": 16376,
+  "torch": "2.15.0+cu132",
+  "torchvision": "0.29.2+cu132",
+  "cuda_runtime": "13.2",
+  "cudnn": 92600,
+  "os": "Windows 11",
+  "python": "3.14.7",
+  "gpu_busy_at_start": false,
+  "results": [
+    {"label": "train 160px b128 amp", "mode": "train", "image_size": 160, "batch_size": 128, "mixed_precision": true, "channels_last": false, "images_per_second": 1984, "peak_memory_gb": 3.3},
+    {"label": "train 160px b128 amp (repeat)", "mode": "train", "image_size": 160, "batch_size": 128, "mixed_precision": true, "channels_last": false, "images_per_second": 2017, "peak_memory_gb": 3.1},
+    {"label": "train 160px b128 amp, cudnn autotune off", "mode": "train", "image_size": 160, "batch_size": 128, "mixed_precision": true, "channels_last": false, "images_per_second": 1988, "peak_memory_gb": 3.1},
+    {"label": "train 160px b256 amp", "mode": "train", "image_size": 160, "batch_size": 256, "mixed_precision": true, "channels_last": false, "images_per_second": 1872, "peak_memory_gb": 7.7},
+    {"label": "train 224px b128 amp", "mode": "train", "image_size": 224, "batch_size": 128, "mixed_precision": true, "channels_last": false, "images_per_second": 970, "peak_memory_gb": 6.9},
+    {"label": "train 160px b128 fp32", "mode": "train", "image_size": 160, "batch_size": 128, "mixed_precision": false, "channels_last": false, "images_per_second": 1036, "peak_memory_gb": 8.0},
+    {"label": "train 160px b128 amp channels_last", "mode": "train", "image_size": 160, "batch_size": 128, "mixed_precision": true, "channels_last": true, "images_per_second": 400, "peak_memory_gb": 3.3},
+    {"label": "train 160px b128 amp channels_last, cudnn autotune off", "mode": "train", "image_size": 160, "batch_size": 128, "mixed_precision": true, "channels_last": true, "images_per_second": 398, "peak_memory_gb": 3.1},
+    {"label": "train 160px b128 fp32 channels_last", "mode": "train", "image_size": 160, "batch_size": 128, "mixed_precision": false, "channels_last": true, "images_per_second": 314, "peak_memory_gb": 8.0},
+    {"label": "eval 160px b256 amp", "mode": "eval", "image_size": 160, "batch_size": 256, "mixed_precision": true, "channels_last": false, "images_per_second": 6017, "peak_memory_gb": 0.8}
+  ],
+  "contended_run_for_reference": {
+    "note": "Same test earlier that day while a game used about 70% of the GPU and 4.4 GB of its memory. Not valid as a speed measurement.",
+    "results": [
+      {"label": "train 160px b128 fp32", "images_per_second": 324},
+      {"label": "train 160px b128 amp", "images_per_second": 394},
+      {"label": "train 160px b128 amp channels_last", "images_per_second": 71}
+    ]
+  }
+}

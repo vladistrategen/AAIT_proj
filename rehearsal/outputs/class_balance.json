@@ -1,0 +1,200 @@
+{
+  "num_classes": 20,
+  "splits": {
+    "train.txt": {
+      "num_images": 1200,
+      "num_classes": 20,
+      "min_per_class": 60,
+      "max_per_class": 60,
+      "mean_per_class": 60.0,
+      "median_per_class": 60.0,
+      "std_per_class": 0.0,
+      "empty_classes": 0,
+      "histogram": {
+        "60": 20
+      }
+    },
+    "dev.txt": {
+      "num_images": 100,
+      "num_classes": 20,
+      "min_per_class": 5,
+      "max_per_class": 5,
+      "mean_per_class": 5.0,
+      "median_per_class": 5.0,
+      "std_per_class": 0.0,
+      "empty_classes": 0,
+      "histogram": {
+        "5": 20
+      }
+    },
+    "val.txt": {
+      "num_images": 100,
+      "num_classes": 20,
+      "min_per_class": 5,
+      "max_per_class": 5,
+      "mean_per_class": 5.0,
+      "median_per_class": 5.0,
+      "std_per_class": 0.0,
+      "empty_classes": 0,
+      "histogram": {
+        "5": 20
+      }
+    },
+    "seed0/labelled_1pct.txt": {
+      "num_images": 12,
+      "num_classes": 20,
+      "min_per_class": 0,
+      "max_per_class": 1,
+      "mean_per_class": 0.6,
+      "median_per_class": 1.0,
+      "std_per_class": 0.48989794855663565,
+      "empty_classes": 8,
+      "histogram": {
+        "0": 8,
+        "1": 12
+      },
+      "seed": 0,
+      "label_pct": 1.0,
+      "share_of_train": 0.01,
+      "num_unlabelled": 1088
+    },
+    "seed0/labelled_5pct.txt": {
+      "num_images": 60,
+      "num_classes": 20,
+      "min_per_class": 3,
+      "max_per_class": 3,
+      "mean_per_class": 3.0,
+      "median_per_class": 3.0,
+      "std_per_class": 0.0,
+      "empty_classes": 0,
+      "histogram": {
+        "3": 20
+      },
+      "seed": 0,
+      "label_pct": 5.0,
+      "share_of_train": 0.05,
+      "num_unlabelled": 1040
+    },
+    "seed0/labelled_20pct.txt": {
+      "num_images": 240,
+      "num_classes": 20,
+      "min_per_class": 12,
+      "max_per_class": 12,
+      "mean_per_class": 12.0,
+      "median_per_class": 12.0,
+      "std_per_class": 0.0,
+      "empty_classes": 0,
+      "histogram": {
+        "12": 20
+      },
+      "seed": 0,
+      "label_pct": 20.0,
+      "share_of_train": 0.2,
+      "num_unlabelled": 860
+    },
+    "seed1/labelled_1pct.txt": {
+      "num_images": 12,
+      "num_classes": 20,
+      "min_per_class": 0,
+      "max_per_class": 1,
+      "mean_per_class": 0.6,
+      "median_per_class": 1.0,
+      "std_per_class": 0.48989794855663565,
+      "empty_classes": 8,
+      "histogram": {
+        "0": 8,
+        "1": 12
+      },
+      "seed": 1,
+      "label_pct": 1.0,
+      "share_of_train": 0.01,
+      "num_unlabelled": 1088
+    },
+    "seed1/labelled_5pct.txt": {
+      "num_images": 60,
+      "num_classes": 20,
+      "min_per_class": 3,
+      "max_per_class": 3,
+      "mean_per_class": 3.0,
+      "median_per_class": 3.0,
+      "std_per_class": 0.0,
+      "empty_classes": 0,
+      "histogram": {
+        "3": 20
+      },
+      "seed": 1,
+      "label_pct": 5.0,
+      "share_of_train": 0.05,
+      "num_unlabelled": 1040
+    },
+    "seed1/labelled_20pct.txt": {
+      "num_images": 240,
+      "num_classes": 20,
+      "min_per_class": 12,
+      "max_per_class": 12,
+      "mean_per_class": 12.0,
+      "median_per_class": 12.0,
+      "std_per_class": 0.0,
+      "empty_classes": 0,
+      "histogram": {
+        "12": 20
+      },
+      "seed": 1,
+      "label_pct": 20.0,
+      "share_of_train": 0.2,
+      "num_unlabelled": 860
+    },
+    "seed2/labelled_1pct.txt": {
+      "num_images": 12,
+      "num_classes": 20,
+      "min_per_class": 0,
+      "max_per_class": 1,
+      "mean_per_class": 0.6,
+      "median_per_class": 1.0,
+      "std_per_class": 0.48989794855663565,
+      "empty_classes": 8,
+      "histogram": {
+        "0": 8,
+        "1": 12
+      },
+      "seed": 2,
+      "label_pct": 1.0,
+      "share_of_train": 0.01,
+      "num_unlabelled": 1088
+    },
+    "seed2/labelled_5pct.txt": {
+      "num_images": 60,
+      "num_classes": 20,
+      "min_per_class": 3,
+      "max_per_class": 3,
+      "mean_per_class": 3.0,
+      "median_per_class": 3.0,
+      "std_per_class": 0.0,
+      "empty_classes": 0,
+      "histogram": {
+        "3": 20
+      },
+      "seed": 2,
+      "label_pct": 5.0,
+      "share_of_train": 0.05,
+      "num_unlabelled": 1040
+    },
+    "seed2/labelled_20pct.txt": {
+      "num_images": 240,
+      "num_classes": 20,
+      "min_per_class": 12,
+      "max_per_class": 12,
+      "mean_per_class": 12.0,
+      "median_per_class": 12.0,
+      "std_per_class": 0.0,
+      "empty_classes": 0,
+      "histogram": {
+        "12": 20
+      },
+      "seed": 2,
+      "label_pct": 20.0,
+      "share_of_train": 0.2,
+      "num_unlabelled": 860
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "budgets": {
+    "1pct": 12,
+    "20pct": 240,
+    "5pct": 60
+  },
+  "dev_per_class": 5,
+  "dev_seed": 0,
+  "files": {
+    "classes.txt": {
+      "num_classes": 20,
+      "sha256": "e1c80ec163b5c7d963b977e99a00eb608513bea9d134b850c46f39c0fe77905a"
+    },
+    "dev.txt": {
+      "num_images": 100,
+      "sha256": "cb74d2b37147907ce2631ad36c257412c7315f8d68cfecb38b991f4dda41648b"
+    },
+    "seed0/labelled_1pct.txt": {
+      "num_images": 12,
+      "sha256": "00855a11834f50c97712331cbbd64f0ba3c59530ac28f6c4561da6e800fa1ef5"
+    },
+    "seed0/labelled_20pct.txt": {
+      "num_images": 240,
+      "sha256": "35af1c0fd745c3ced79734b1e760835811c4e7056e887684f3685e0daa6ec58d"
+    },
+    "seed0/labelled_5pct.txt": {
+      "num_images": 60,
+      "sha256": "efdfe4b2a6cd6634533928e432bea7139a8bc7ef9c9d37158da76b425fe12f16"
+    },
+    "seed1/labelled_1pct.txt": {
+      "num_images": 12,
+      "sha256": "2c973d485275238b3d76a7ad34ebb8247950df96a3aa4bc0288af1c49665f41b"
+    },
+    "seed1/labelled_20pct.txt": {
+      "num_images": 240,
+      "sha256": "3defc55e074971ab486c4e52c20b0716b20e7a6ae13ace227452fe656dbcce9d"
+    },
+    "seed1/labelled_5pct.txt": {
+      "num_images": 60,
+      "sha256": "d3cc4e1b820bcafa4bcce58a7d26d528d956162fbd01600bec7a3c5a8e3e2529"
+    },
+    "seed2/labelled_1pct.txt": {
+      "num_images": 12,
+      "sha256": "51e7b1f1207ece615eafe937869db7883a6d25bc2eec57d631427c2f6ece5566"
+    },
+    "seed2/labelled_20pct.txt": {
+      "num_images": 240,
+      "sha256": "2b3ddd839e18b04d30fcd26771db69f7cf40f4c4f1515d2cab51ef19d6a37ef5"
+    },
+    "seed2/labelled_5pct.txt": {
+      "num_images": 60,
+      "sha256": "31f3aa7e7995e793496a30fb21d373636093482fed0e6aeae2cbf5e98c145e51"
+    },
+    "train.txt": {
+      "num_images": 1200,
+      "sha256": "9bd8930df0e5668f1f5b8d2256130491c0dfb53a9420584fcd935af6fb748381"
+    },
+    "val.txt": {
+      "num_images": 100,
+      "sha256": "a0056581cf8100e3d828d9a33963e580c176fb8205273aa75837a617ebc7b894"
+    }
+  },
+  "format_version": 1,
+  "label_pcts": [
+    1.0,
+    5.0,
+    20.0
+  ],
+  "num_classes": 20,
+  "num_train": 1200,
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}
