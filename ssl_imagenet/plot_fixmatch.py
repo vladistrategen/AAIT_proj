@@ -228,7 +228,7 @@ def plot_per_class(runs: Sequence[Run], step: int | None = None, note: str | Non
         total = sum(selected)
         colour = colours[run.label]
         empty = sum(1 for s in selected if s == 0)
-        label = f"{run.label} ({empty} classes without any)"
+        label = f"{run.label} ({empty} {'class' if empty == 1 else 'classes'} without any)"
         if total:
             shares = sorted((s / total for s in selected), reverse=True)
             ranks = [100 * (i + 0.5) / num_classes for i in range(num_classes)]
@@ -251,7 +251,8 @@ def plot_per_class(runs: Sequence[Run], step: int | None = None, note: str | Non
     _value_axis(ax_acc, "y")
     for ax in (ax_share, ax_acc):
         ax.set_xlim(0, 100)
-    _legend_above(ax_share, ncol=1)
+    handles, labels = ax_share.get_legend_handles_labels()
+    ax_acc.legend(handles, labels, loc="lower left", frameon=False, labelcolor=INK_SECONDARY)
     return fig
 
 
@@ -325,13 +326,16 @@ def plot_budget(points: Sequence[dict], split: str, metric: str = "top1", note: 
                 highs.append(values[0])
             ax.scatter([x] * len(values), values, color=colour, s=10, alpha=0.6, linewidths=0)
         if seeds > 1:
-            ax.fill_between(xs, lows, highs, color=colour, alpha=0.12, linewidth=0)
+            ax.fill_between(xs, [max(0.0, v) for v in lows], [min(1.0, v) for v in highs],
+                            color=colour, alpha=0.12, linewidth=0)
     budgets = sorted({p["unlabelled_pct"] for p in points})
     ax.set_xscale("log")
     ax.set_xticks(budgets, [_pct(b) for b in budgets])
     ax.minorticks_off()
     ax.set_xlabel("Share of the unlabelled set used")
     ax.set_ylabel(metric.replace("top", "Top-"))
+    low, high = ax.get_ylim()
+    ax.set_ylim(max(0.0, low), min(1.0, high))
     ax.yaxis.set_major_formatter(PercentFormatter(1.0, decimals=0))
     _value_axis(ax, "y")
     _legend_above(ax, ncol=min(3, len(groups)))
