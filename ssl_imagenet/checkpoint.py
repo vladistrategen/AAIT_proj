@@ -16,6 +16,7 @@ A checkpoint is one ``torch.save`` file holding a dictionary::
         ...
       },
       "optimizer": ..., "scheduler": ..., "scaler": ...   # optional, for resuming
+      "extra": {...},                 # optional, other training state for resuming
     }
 
 Only tensors and plain Python values are stored, so the file loads with
@@ -67,6 +68,7 @@ def save_checkpoint(
     optimizer: torch.optim.Optimizer | None = None,
     scheduler: Any | None = None,
     scaler: Any | None = None,
+    extra: dict[str, Any] | None = None,
 ) -> Path:
     """Write a checkpoint.
 
@@ -91,6 +93,8 @@ def save_checkpoint(
         payload["scheduler"] = scheduler.state_dict()
     if scaler is not None:
         payload["scaler"] = scaler.state_dict()
+    if extra is not None:
+        payload["extra"] = extra
     tmp = path.with_name(path.name + ".tmp")
     torch.save(payload, tmp)
     os.replace(tmp, path)
