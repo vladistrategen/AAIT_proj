@@ -13,8 +13,8 @@ FixMatch runs both build on:
 
 ## Status on 2026-12-14
 
-- The code is complete and its 87 tests pass. The FixMatch run (section 7)
-  adds 19 more.
+- The code is complete and its 87 tests pass. The FixMatch run and its plots
+  (section 7) add 30 more.
 - Nothing has run on real ImageNet yet: it is not on disk. There are no real
   splits, no loader throughput and no accuracy numbers.
 - The only real measurement is the model-only GPU speed, in `benchmarks/`.
@@ -281,6 +281,21 @@ Other settings:
   The learning rate is a starting point: tune it on the dev split.
 - `--device auto` picks CUDA, then Apple MPS, then CPU.
 
+Plots and a table of the runs, read from their folders (`--note` adds a bold
+line under the title):
+
+| Output | Command |
+| --- | --- |
+| Share above threshold, pseudo-label accuracy and dev top-1 against the step | `python -m ssl_imagenet.plot_fixmatch training runs/fixmatch_1pct_seed0 runs/fixmatch_t07_1pct_seed0 --out plots/training.png` |
+| Spread of the pseudo-labels over the classes, per-class accuracy | `python -m ssl_imagenet.plot_fixmatch per-class runs/fixmatch_1pct_seed0 runs/fixmatch_da_1pct_seed0 --out plots/per_class.png` |
+| Budget ablation: top-1 against the unlabelled share | `python -m ssl_imagenet.plot_fixmatch budget runs/fixmatch_1pct_u*_seed* --results results/*_val.json --out plots/budget.png` |
+| Most confident wrong pseudo-labels, with images | `python -m ssl_imagenet.plot_fixmatch failures runs/fixmatch_1pct_seed0 --train-root D:/imagenet/train --splits splits --out plots/failures.png` |
+| Markdown table, one row per run | `python -m ssl_imagenet.plot_fixmatch report runs/* --out results/fixmatch_runs.md` |
+
+`budget` takes the top-1 of an `evaluate` result whose checkpoint is in the
+run folder, and otherwise the best dev top-1 of the run; its subtitle says
+which.
+
 Try it on the generated data (about 1.5 minutes on an Apple M-series GPU):
 
 ```bash
@@ -338,9 +353,10 @@ python -m ssl_imagenet.make_splits --train-root fake_imagenet/train --val-root f
 | `ssl_imagenet/evaluate.py` | `evaluate()` and the eval command |
 | `ssl_imagenet/fixmatch.py` | FixMatch loss, pseudo-labels, distribution alignment, EMA, schedule |
 | `ssl_imagenet/train_fixmatch.py` | The FixMatch training command |
+| `ssl_imagenet/plot_fixmatch.py` | Plots and a table of FixMatch run folders |
 | `ssl_imagenet/make_splits.py`, `split_report.py`, `bench_loader.py`, `aggregate_seeds.py`, `fake.py` | Commands |
 | `ssl_imagenet/plot_results.py` | Plots of the result files |
-| `tests/` | 106 tests on a generated dataset |
+| `tests/` | 117 tests on a generated dataset |
 | `tools/gpu_speed.py` | Model-only GPU speed test |
 | `tools/make_groups_from_wordnet.py` | Rebuilds the class groups file |
 | `benchmarks/` | GPU speed measured on 2026-12-14, with its plot |
