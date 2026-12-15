@@ -13,7 +13,8 @@ FixMatch runs both build on:
 
 ## Status on 2026-12-14
 
-- The code is complete and its 87 tests pass.
+- The code is complete and its 87 tests pass. The FixMatch run (section 7)
+  adds 19 more.
 - Nothing has run on real ImageNet yet: it is not on disk. There are no real
   splits, no loader throughput and no accuracy numbers.
 - The only real measurement is the model-only GPU speed, in `benchmarks/`.
@@ -223,6 +224,69 @@ test when two results are close.
 - The `groups` plot splits each error into "wrong class, same group" and
   "wrong group".
 
+## 7. Train FixMatch (owner: Ratel Alexandre)
+
+`ssl_imagenet.train_fixmatch` is the pseudo-labelling run. It uses the loaders
+above and writes checkpoints in the shared format, so `evaluate` and
+`aggregate_seeds` read them unchanged.
+
+```bash
+python -m ssl_imagenet.train_fixmatch --train-root D:/imagenet/train --splits splits --seed 0 --label-pct 1 --steps 100000 --out runs/fixmatch_1pct_seed0
+```
+
+Each step: labelled cross-entropy, plus cross-entropy on the strong view of
+every unlabelled image whose weak view is predicted above `--threshold`
+(default 0.95). The unlabelled term is averaged over the whole unlabelled
+batch, as in the paper. Dev evaluations and `best_dev.pt` use an EMA of the
+weights (decay 0.999, with a warm-up for the first steps).
+
+The planned delta-steps and the budget ablation are flags. Give each variant
+its own `--method`, because that is the name `evaluate` and `aggregate_seeds`
+group results by:
+
+| Change | Flags |
+| --- | --- |
+| 1. Threshold 0.95 → 0.7 | `--threshold 0.7 --method fixmatch_t07` |
+| 2. Distribution alignment to uniform | `--dist-align --method fixmatch_da` |
+| 3. Labelled-only warm-up | `--warmup-steps 5000 [--ramp-steps 5000] --method fixmatch_warmup` |
+| Budget ablation | `--unlabelled-pct 10` / `30` / `100` |
+
+What the run folder holds:
+
+| File | Content |
+| --- | --- |
+| `last.pt`, `best_dev.pt` | Checkpoints (EMA weights, optimiser and the rest of the training state). `best_dev.pt` has the best dev top-1. |
+| `train_log.jsonl` | Every `--log-every` steps: losses, learning rate, current `lambda_u`, images/s, share of unlabelled images above the threshold, pseudo-label accuracy, classes without pseudo-labels |
+| `eval_log.jsonl` | Every `--eval-every` steps: dev top-1 / top-5 of the EMA and the raw weights, pseudo-label stats over the interval |
+| `pseudo_per_class.jsonl` | Pseudo-labels selected and correct for each class, per eval interval (for delta-step 2) |
+| `failures.jsonl` | The most confident wrong pseudo-labels of each interval, with image paths |
+| `config.json`, `summary.json` | Settings, steps done, wall time |
+
+Hidden labels feed these logs only, never the loss. Pseudo-label stats are
+measured on the labels actually used, after distribution alignment when it is
+on.
+
+Other settings:
+
+- By default the weak views go through a separate no-gradient forward pass,
+  which uses about half the GPU memory of the paper's single pass over
+  labelled + weak + strong. `--joint-forward` gives the paper's version.
+- `--max-hours` stops and saves after a wall-time budget, to match GPU-hours
+  with the baseline. `--resume runs/<run>/last.pt` continues a run. The
+  samplers are reseeded on resume, so a resumed run is not identical to an
+  uninterrupted one.
+- Optimiser: SGD with Nesterov momentum 0.9, `--lr 0.1`,
+  `--weight-decay 3e-4` (not on biases and BatchNorm), FixMatch cosine decay
+  `cos(7πk/16K)`, optional `--lr-warmup-steps`. Mixed precision on CUDA.
+  The learning rate is a starting point: tune it on the dev split.
+- `--device auto` picks CUDA, then Apple MPS, then CPU.
+
+Try it on the generated data (about 1.5 minutes on an Apple M-series GPU):
+
+```bash
+python -m ssl_imagenet.train_fixmatch --train-root fake_imagenet/train --splits fake_imagenet/splits --label-pct 5 --image-size 64 --batch-size 16 --mu 3 --workers 4 --arch resnet18 --steps 300 --lr 0.03 --threshold 0.7 --out runs/fixmatch_smoke
+```
+
 ## GPU reference numbers
 
 Model only, no data loading: ResNet-50 on synthetic batches, measured on
@@ -272,9 +336,11 @@ python -m ssl_imagenet.make_splits --train-root fake_imagenet/train --val-root f
 | `ssl_imagenet/metrics.py`, `stats.py` | Accuracy counters, pseudo-label meter, confidence intervals |
 | `ssl_imagenet/checkpoint.py` | The shared checkpoint format |
 | `ssl_imagenet/evaluate.py` | `evaluate()` and the eval command |
+| `ssl_imagenet/fixmatch.py` | FixMatch loss, pseudo-labels, distribution alignment, EMA, schedule |
+| `ssl_imagenet/train_fixmatch.py` | The FixMatch training command |
 | `ssl_imagenet/make_splits.py`, `split_report.py`, `bench_loader.py`, `aggregate_seeds.py`, `fake.py` | Commands |
 | `ssl_imagenet/plot_results.py` | Plots of the result files |
-| `tests/` | 87 tests on a generated dataset |
+| `tests/` | 106 tests on a generated dataset |
 | `tools/gpu_speed.py` | Model-only GPU speed test |
 | `tools/make_groups_from_wordnet.py` | Rebuilds the class groups file |
 | `benchmarks/` | GPU speed measured on 2026-12-14, with its plot |
