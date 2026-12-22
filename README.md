@@ -14,7 +14,7 @@ FixMatch runs both build on:
 ## Status on 2026-12-14
 
 - The code is complete and its 87 tests pass. The FixMatch run and its plots
-  (section 7) add 30 more.
+  (section 7) add 30 more, the supervised baseline (section 8) 5.
 - Nothing has run on real ImageNet yet: it is not on disk. There are no real
   splits, no loader throughput and no accuracy numbers.
 - The only real measurement is the model-only GPU speed, in `benchmarks/`.
@@ -302,6 +302,36 @@ Try it on the generated data (about 1.5 minutes on an Apple M-series GPU):
 python -m ssl_imagenet.train_fixmatch --train-root fake_imagenet/train --splits fake_imagenet/splits --label-pct 5 --image-size 64 --batch-size 16 --mu 3 --workers 4 --arch resnet18 --steps 300 --lr 0.03 --threshold 0.7 --out runs/fixmatch_smoke
 ```
 
+## 8. Train the supervised baseline and the upper bound
+
+`ssl_imagenet.train_supervised` trains on labelled images only. The network,
+optimiser, schedule, EMA and dev evaluation are those of `train_fixmatch`, so
+the unlabelled images are the only difference in the comparison.
+
+```bash
+python -m ssl_imagenet.train_supervised --train-root D:/imagenet/train --splits splits --seed 0 --label-pct 1 --match-fixmatch-steps 100000 --out runs/supervised_1pct_seed0
+```
+
+```bash
+python -m ssl_imagenet.train_supervised --train-root D:/imagenet/train --splits splits --seed 0 --label-pct 100 --match-fixmatch-steps 100000 --out runs/supervised_100pct_seed0
+```
+
+- `--label-pct 100` is the upper bound: every training image outside the dev
+  split, with its label.
+- `--match-fixmatch-steps N` picks the steps that cost as much GPU time as `N`
+  FixMatch steps. A forward pass without gradients counts as 1/3 of a training
+  pass, from the GPU numbers below (2,000 and 6,000 images/s). Pass
+  `--fixmatch-batch-size` and `--fixmatch-mu` when they are not 64 and 5.
+- Labelled images get the strong augmentation. `--weak-aug` turns it off.
+- `--max-hours`, `--resume` and the run folder work as in section 7, without
+  the pseudo-label files.
+
+After `evaluate` on both methods, compare them on shared seeds:
+
+```bash
+python -m ssl_imagenet.aggregate_seeds results/*_val.json --compare fixmatch supervised --out results/summary.json
+```
+
 ## GPU reference numbers
 
 Model only, no data loading: ResNet-50 on synthetic batches, measured on
@@ -353,10 +383,11 @@ python -m ssl_imagenet.make_splits --train-root fake_imagenet/train --val-root f
 | `ssl_imagenet/evaluate.py` | `evaluate()` and the eval command |
 | `ssl_imagenet/fixmatch.py` | FixMatch loss, pseudo-labels, distribution alignment, EMA, schedule |
 | `ssl_imagenet/train_fixmatch.py` | The FixMatch training command |
+| `ssl_imagenet/train_supervised.py` | The supervised baseline and upper-bound training command |
 | `ssl_imagenet/plot_fixmatch.py` | Plots and a table of FixMatch run folders |
 | `ssl_imagenet/make_splits.py`, `split_report.py`, `bench_loader.py`, `aggregate_seeds.py`, `fake.py` | Commands |
 | `ssl_imagenet/plot_results.py` | Plots of the result files |
-| `tests/` | 117 tests on a generated dataset |
+| `tests/` | 122 tests on a generated dataset |
 | `tools/gpu_speed.py` | Model-only GPU speed test |
 | `tools/make_groups_from_wordnet.py` | Rebuilds the class groups file |
 | `benchmarks/` | GPU speed measured on 2026-12-14, with its plot |
